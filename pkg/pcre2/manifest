@@ -1,0 +1,4 @@
+name: pcre2
+version: 10.44
+arch: x86_64
+description: Perl-compatible regular expressions, 8-bit library (CactOS port)

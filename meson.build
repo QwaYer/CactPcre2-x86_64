@@ -63,6 +63,7 @@ libpcre2_sources = files(
   'src/pcre2_string_utils.c', 'src/pcre2_study.c', 'src/pcre2_substitute.c',
   'src/pcre2_substring.c', 'src/pcre2_tables.c', 'src/pcre2_ucd.c',
   'src/pcre2_ucptables.c', 'src/pcre2_valid_utf.c', 'src/pcre2_xclass.c',
+  'src/pcre2_jit_compile.c',
 )
 
 libpcre2_a = static_library('pcre2-8',

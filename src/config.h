@@ -2,7 +2,8 @@
  * config.h — the CactOS PCRE2 build configuration.
  *
  * Derived from upstream's config.h.generic: SUPPORT_PCRE2_8 selects the 8-bit
- * library, SUPPORT_UNICODE matches a stock PCRE2, JIT is off, and the HAVE_*
+ * library, SUPPORT_UNICODE matches a stock PCRE2, SUPPORT_JIT gives GLib's
+ * gregex.c the jit entry points it calls unconditionally, and the HAVE_*
  * macros are set for the headers/functions CactLibc provides.
  */
 #ifndef PCRE2_CACT_CONFIG_H
@@ -12,9 +13,10 @@
 #define PACKAGE_VERSION "10.44"
 #define VERSION "10.44"
 
-/* The 8-bit library, with Unicode (no EBCDIC, no JIT). */
+/* The 8-bit library, with Unicode and JIT. */
 #define SUPPORT_PCRE2_8 1
 #define SUPPORT_UNICODE 1
+#define SUPPORT_JIT 1
 
 /* Headers CactLibc provides. */
 #define HAVE_INTTYPES_H 1
